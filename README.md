@@ -119,17 +119,6 @@ The dashboard consists of multiple interactive pages:
 
 ---
 
-## 📸 Dashboard Preview
-
-<p align="center">
-  <img src="https://via.placeholder.com/800x400.png?text=Home+Dashboard" width="600"/>
-  <img src="https://via.placeholder.com/800x400.png?text=Demographics+Analysis" width="600"/>
-  <img src="https://via.placeholder.com/800x400.png?text=Performance+Dashboard" width="600"/>
-  <img src="https://via.placeholder.com/800x400.png?text=Insights+Page" width="600"/>
-</p>
-
----
-
 ## 🙏 Acknowledgment
 
 Special thanks to my **instructor, mentor, and training academy** for their guidance and continuous support throughout this project.
